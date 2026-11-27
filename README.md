@@ -27,3 +27,4 @@ g++ -O2 -std=c++17 <filename>.cpp -o solution
 
 ---
 *Maintained as part of daily competitive programming and DSA practice.*
+
