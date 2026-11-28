@@ -19,7 +19,7 @@ int main() {
 
 		sort(ratings.begin(), ratings.end());
 
-		int sum = 0;
+		long long sum = 0;
 		int tutInd = -1;
 		for(int i = 0; i < n; i++) {
 			sum += ratings[i];
@@ -39,7 +39,7 @@ int main() {
 				maxi = maxi + ratings[i];
 			}
 		} else if(tutInd != -1 && tutInd < n) {
-			maxi = ((tutInd - k + 1) / k) * p * 1LL;
+			maxi = 1LL * ((tutInd - k + 1) / k) * p;
 
 			for(int i = tutInd - k + 1; i < n; i++) {
 				if(i >= 0) {
@@ -49,7 +49,7 @@ int main() {
 		} else {
 			int fromFront = n / k;
 			int fromBack = n % k;
-			maxi = fromFront * p * 1LL;
+			maxi = 1LL * fromFront * p;
 
 			int i = n - 1;
 			int hue = 0;
