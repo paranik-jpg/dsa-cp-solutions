@@ -16,15 +16,27 @@ int main() {
 			cin >> a[i];
 		}
 
-		sort(a.begin(), a.begin());
+		sort(a.begin(), a.end());
+		int ind = n - 1;
+		for(int i = 0; i < n; i++) {
+			if(a[i] == a[n - 1]) {
+				ind = i;
+				break;
+			}
+		}
+
 		if(a[0] == a[n - 1]) {
 			cout << -1 << '\n';
 		} else {
-			for(int i = 0; i < n - 1; i++) {
+			cout << ind << " " << n - ind << '\n';
+			for(int i = 0; i <= ind - 1; i++) {
 				cout << a[i] << " ";
 			}
 			cout << '\n';
-			cout << a[n] << '\n';
+			for(int i = 0; i < n - ind; i++) {
+				cout << a[n - 1] << " ";
+			}
+			cout << '\n';
 		}
 	}
 	return 0;
